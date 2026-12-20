@@ -27,14 +27,14 @@ The notebook treats waste volume as a time series. It converts the series into s
 
 ## Results
 
-**Simple RNN (test set, scaled values):**
+**Test set results (on MinMax-scaled values):**
 
-| Metric | Value |
-|---|---|
-| Test Loss (MSE) | 0.0089 |
-| Test MAE | 0.0756 |
+| Model | Test Loss (MSE) | Test MAE |
+|---|---|---|
+| Simple RNN | 0.0089 | 0.0756 |
+| Stacked LSTM (early stopping) | 0.0092 | 0.0769 |
 
-The notebook also plots actual vs. predicted waste volume for the test set.
+Both models perform almost identically; the simpler RNN is marginally better here. The notebook also plots actual vs. predicted waste volume for the test set.
 
 ## Tech Stack
 
@@ -92,6 +92,9 @@ waste-management/
 
 ## Author
 
-**Dhruv Bhavin Shah**
+**Archi Lad**
 GitHub: [archi-13](https://github.com/archi-13)
 
+## License
+
+This project is open source and available under the [MIT License](LICENSE).
